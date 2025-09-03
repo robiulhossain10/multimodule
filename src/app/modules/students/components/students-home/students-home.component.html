@@ -1,0 +1,87 @@
+<app-navbar></app-navbar>
+<div class="container mt-4">
+  <h2 class="mb-4 text-primary fw-bold">
+    🎓 Student Dashboard
+  </h2>
+
+  <!-- Stats Row -->
+  <div class="row g-3 mb-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title text-muted">Total Students</h5>
+          <h2 class="fw-bold text-primary">120</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title text-muted">Active Courses</h5>
+          <h2 class="fw-bold text-success">8</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title text-muted">Pending Tasks</h5>
+          <h2 class="fw-bold text-danger">5</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="mb-4">
+    <button class="btn btn-primary me-2">View Students</button>
+    <button class="btn btn-success me-2">Add Student</button>
+    <button class="btn btn-outline-secondary">Reports</button>
+  </div>
+
+  <!-- Recent Students Table -->
+  <div class="card shadow-sm border-0">
+    <div class="card-header bg-light">
+      <h5 class="mb-0">Recent Students</h5>
+    </div>
+    <div class="table-responsive">
+      <table class="table table-hover mb-0">
+        <thead class="table-light">
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>GPA</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Alice Johnson</td>
+            <td>Computer Science</td>
+            <td>3.8</td>
+            <td><span class="badge bg-success">Active</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Bob Smith</td>
+            <td>Mathematics</td>
+            <td>3.5</td>
+            <td><span class="badge bg-warning">Pending</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Charlie Lee</td>
+            <td>Physics</td>
+            <td>3.9</td>
+            <td><span class="badge bg-success">Active</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+

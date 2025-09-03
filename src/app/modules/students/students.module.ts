@@ -6,6 +6,7 @@ import { StudentsComponent } from './students.component';
 import { StudentListComponent } from './components/student-list/student-list.component';
 import { StudentDetailsComponent } from './components/student-details/student-details.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
+import { StudentsHomeComponent } from './components/students-home/students-home.component';
 
 
 @NgModule({
@@ -13,7 +14,8 @@ import { NavbarComponent } from './components/navbar/navbar.component';
     StudentsComponent,
     StudentListComponent,
     StudentDetailsComponent,
-    NavbarComponent
+    NavbarComponent,
+    StudentsHomeComponent
   ],
   imports: [
     CommonModule,
