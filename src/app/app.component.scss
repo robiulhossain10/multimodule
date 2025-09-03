@@ -1,0 +1,73 @@
+/* Glassy gradient navbar */
+.nav-glass {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  backdrop-filter: blur(6px);
+  --bs-navbar-padding-y: .6rem;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+/* Brand accent */
+.brand-dot {
+  width: .75rem; height: .75rem; border-radius: 9999px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  display: inline-block;
+}
+
+/* Links */
+.nav-link {
+  position: relative;
+  color: #f2f6ff !important;
+  font-weight: 500;
+  padding: .5rem .75rem;
+  transition: color .2s ease;
+}
+
+.nav-link.active,
+.nav-link:focus,
+.nav-link:hover {
+  color: #ffe27a !important;
+}
+
+/* Underline hover animation (desktop) */
+@media (min-width: 992px) {
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: .75rem; right: .75rem; bottom: .25rem;
+    height: 2px; background: #ffe27a; transform: scaleX(0);
+    transform-origin: left; transition: transform .25s ease;
+  }
+  .nav-link:hover::after,
+  .nav-link.active::after { transform: scaleX(1); }
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  border: 0;
+  border-radius: 12px;
+  padding: .4rem;
+}
+.dropdown-item {
+  border-radius: 8px;
+  font-weight: 500;
+}
+.dropdown-item:hover {
+  background: #2a5298;
+  color: #fff;
+}
+
+/* Fancy pill button */
+.btn-pill {
+  display: inline-block;
+  padding: .5rem 1rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: #fff; text-decoration: none; font-weight: 600;
+  box-shadow: 0 6px 18px rgba(255, 75, 43, .25);
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.btn-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(255, 75, 43, .35);
+  color: #fff;
+}
